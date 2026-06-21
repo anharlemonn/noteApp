@@ -1,0 +1,25 @@
+{
+  "name": "noteapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anharlemonn/noteApp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/anharlemonn/noteApp/issues"
+  },
+  "homepage": "https://github.com/anharlemonn/noteApp#readme",
+  "devDependencies": {
+    "electron": "^42.4.1"
+  }
+}
